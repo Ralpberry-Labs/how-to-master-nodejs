@@ -1,0 +1,6 @@
+title: "How to Master Node.js: The Complete 2027 Backend JavaScript Roadmap"
+description: "How to master Node.js in 2027: a free backend JavaScript roadmap covering the event loop, core modules, Express, Fastify, PostgreSQL, auth, security, testing, TypeScript, performance and deployment on Node.js 26 LTS, with resources and projects."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

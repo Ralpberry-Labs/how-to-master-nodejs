@@ -1,0 +1,19 @@
+{
+  "description": "How to master Node.js in 2027: a free backend JavaScript roadmap covering the event loop, core modules, Express, Fastify, PostgreSQL, auth, security, testing, TypeScript, performance and deployment on Node.js 26 LTS, with resources and projects.",
+  "topics": [
+    "nodejs",
+    "node",
+    "javascript",
+    "backend",
+    "learn-nodejs",
+    "nodejs-roadmap",
+    "express",
+    "fastify",
+    "typescript",
+    "rest-api",
+    "backend-development",
+    "roadmap",
+    "react"
+  ],
+  "pages": true
+}
